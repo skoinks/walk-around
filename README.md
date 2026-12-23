@@ -1,5 +1,7 @@
 # Walk Around
 
+![Walk Around](images/banner.png)
+
 Get out of the truck in SnowRunner and walk around. You get out by the driver's door. There is no character model, only the view, and the driver isn't shown while you're out. Your game files are not changed.
 
 - Trucks, buildings and rocks are solid. Steep slopes can't be climbed, and deep water stops you.
