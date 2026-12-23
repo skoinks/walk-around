@@ -4,9 +4,16 @@
 
 Get out of the truck in SnowRunner and walk around. You get out by the driver's door. There is no character model, only the view, and the driver isn't shown while you're out. Your game files are not changed.
 
+![Getting out of a truck, walking around it and getting back in](images/walking.gif)
+
 - Trucks, buildings and rocks are solid. Steep slopes can't be climbed, and deep water stops you.
 - Stand by the cab of any truck you've unlocked to get in. Its name shows at the bottom of the screen.
 - The truck you left stays where it is, with the handbrake on.
+
+![Standing at a truck's cab, with its name at the bottom of the screen](images/get_in.png)
+
+The gear shifter in the pictures is [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul), and the compass and inclinometer are from
+[Overdue Maintenance](https://github.com/skoinks/overdue-maintenance).
 
 ## Keys
 
