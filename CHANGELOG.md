@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1
+
+- Works with a controller. The left stick walks and the right stick looks around. D-pad left + left stick press gets out, Y gets in by a cab,
+  and a left stick press sprints until you stand still.
+- Outside the truck, the other controller buttons do nothing but open the map and the pause menu. A button can do one thing on foot and
+  another while you drive.
+- Get in when outside is a key of its own in MODS.
+- In MODS, a key can have any controller button, or any two pressed together, B, X, View and the triggers too. The message that the game
+  uses a button is gone. On a key's row, hold left for the original button or right for none.
+- Use the `srloader.asi` from this zip or a newer one. An older one doesn't have what this version needs.
+
 ## 1.0.2
 
 - The same loader as Overdue Maintenance 1.17, whose new Controller buttons mod needs it. Nothing else has changed.

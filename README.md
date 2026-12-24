@@ -17,16 +17,21 @@ The gear shifter in the pictures is [Gearbox Overhaul](https://github.com/skoink
 
 ## Keys
 
-| What | Key |
-|---|---|
-| Get out, or get in by a cab | Numpad 9 |
-| Go back to the truck you left | Hold Numpad 9 |
-| Walk | The driving keys |
-| Look around | Mouse |
-| Sprint | Ctrl |
-| Show the cursor | Hold Shift |
+| What | Keyboard and mouse | Controller |
+|---|---|---|
+| Get out | Numpad 9 | D-pad left + left stick press |
+| Get in by a cab | Numpad 9 | Y |
+| Go back to the truck you left | Hold Numpad 9 | Hold Y |
+| Walk | The driving keys | Left stick |
+| Look around | Mouse | Right stick |
+| Sprint | Hold Ctrl | Left stick press, until you stand still |
+| Show the cursor | Hold Shift | none |
 
-Numpad 9, Ctrl and Shift can be changed in MODS. Walk Around has no controller buttons.
+All but the driving keys, the mouse and the sticks can be changed in MODS. On foot, the other controller buttons do nothing but open the map
+and the pause menu, so a button can do one thing there and another while you drive. Looking around uses the game's sensitivity and
+inverted settings for the controller.
+
+On a PlayStation controller, D-pad left is the game's engine button, so getting out has no button at first. Choose one in MODS.
 
 ## Requirements
 
