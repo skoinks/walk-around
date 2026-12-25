@@ -33,10 +33,6 @@ inverted settings for the controller.
 
 On a PlayStation controller, D-pad left is the game's engine button, so getting out has no button at first. Choose one in MODS.
 
-## Option
-
-**Always get in to the cab view** (off): getting in puts you in the driver's seat. Off gives back the view you had when you got out.
-
 ## Requirements
 
 - SnowRunner on PC. Tested on the Steam version.
