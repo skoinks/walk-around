@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2
+
+- Fixed: if you got out from the cab view, getting back in showed the truck from outside. It's now the view you left.
+- Fixed: the mods didn't load with some versions of `initial.pak` rebuilt by other mods, with the message "not back to back with the entry
+  before it". Next Gen Graphics is likely one of them.
+- The same loader as Overdue Maintenance and Gearbox Overhaul 1.19.
+- The README has the launch options for Linux and Steam Deck.
+
 ## 1.1
 
 - Works with a controller. The left stick walks and the right stick looks around. D-pad left + left stick press gets out, Y gets in by a cab,
