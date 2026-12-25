@@ -33,6 +33,10 @@ inverted settings for the controller.
 
 On a PlayStation controller, D-pad left is the game's engine button, so getting out has no button at first. Choose one in MODS.
 
+## Option
+
+**Always get in to the cab view** (off): getting in puts you in the driver's seat. Off gives back the view you had when you got out.
+
 ## Requirements
 
 - SnowRunner on PC. Tested on the Steam version.
@@ -46,6 +50,12 @@ Sideloader, the mod loader, is included.
 2. Download the zip from Releases.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
 4. Start the game. **MODS** in the main menu has the switch and the keys.
+
+On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
 
 To update, copy the new `scripts` folder over the old one.
 
