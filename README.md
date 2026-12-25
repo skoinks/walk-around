@@ -55,6 +55,9 @@ WINEDLLOVERRIDES="dinput8=n,b" %command%
 
 To update, copy the new `scripts` folder over the old one.
 
+`srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
+[Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
+
 To uninstall, delete `scripts\srmods\walk_around.srmod`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
 
 ## Known limits
@@ -69,9 +72,13 @@ To uninstall, delete `scripts\srmods\walk_around.srmod`. If you have no other Si
 
 Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.
 
+## My other mods
+
+- [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
+- [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
+- [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
+- [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
 ## Terms
 
 Free to use. Please don't reupload or modify it. The source code is not included.
-
-See also [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul),
-[Tank Tracks](https://github.com/skoinks/tank-tracks) and [Sideloader](https://github.com/skoinks/sideloader).
