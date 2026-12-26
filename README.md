@@ -74,4 +74,5 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 Free to use. Please don't reupload or modify it. The source code is not included.
 
 See also [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul),
-[Tank Tracks](https://github.com/skoinks/tank-tracks) and [Sideloader](https://github.com/skoinks/sideloader).
+[Exterior Gauges](https://github.com/skoinks/exterior-gauges), [Tank Tracks](https://github.com/skoinks/tank-tracks) and
+[Sideloader](https://github.com/skoinks/sideloader).
