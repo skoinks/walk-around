@@ -1,0 +1,210 @@
+Japanese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+メインメニューの「MOD」でのみ変更できます。
+
+[core 2]
+Press a key
+キーを押す
+
+[core 3]
+or
+または
+
+[core 4]
+D-pad up
+十字キー上
+
+[core 5]
+D-pad down
+十字キー下
+
+[core 6]
+D-pad left
+十字キー左
+
+[core 7]
+D-pad right
+十字キー右
+
+[core 8]
+left stick
+左スティック
+
+[core 9]
+right stick
+右スティック
+
+[core 10]
+Cross
+×ボタン
+
+[core 11]
+Circle
+○ボタン
+
+[core 12]
+Square
+□ボタン
+
+[core 13]
+Triangle
+△ボタン
+
+[core 14]
+The same key is also {1}.
+同じキーが「{1}」にも使われています。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+左右でキーボードかコントローラーを選び、押して変更します。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
+
+[core 17]
+To change the controller button
+コントローラーのボタンの変更:
+
+[core 18]
+Press a button
+ボタンを押す
+
+[core 19]
+Keyboard
+キーボード
+
+[core 20]
+Controller
+コントローラー
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Modがありません。.srmodファイルをscripts/srmodsフォルダーに入れて、ゲームを再起動してください。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+新しいボタンを押します。2つ同時の場合は、1つ目を押したまま2つ目を押します。何も押さずに待つと元のままです。この行で左を長押しすると初期設定に戻り、右を長押しすると割り当てなしになります。
+
+[core 23]
+The same controller button is also {1}.
+同じコントローラーのボタンが「{1}」にも使われています。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+トラックの外でのみ働くので、運転中に別の操作をするボタンも使えます。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+単独のボタンを割り当てると、運転中はそのボタンの本来の操作ができなくなります。
+
+[core 26]
+Can't use {1}
+{1}は使えません
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 28]
+type
+入力
+
+[core 29]
+delete
+削除
+
+[core 30]
+space
+スペース
+
+[core 31]
+capital
+大文字
+
+[core 32]
+done
+完了
+
+[core 33]
+cancel
+キャンセル
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+対応がオンの間は、Next Gen Gameplayがこれを行います。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は使われません。
+
+[core 36]
+Needs Clutch on.
+「クラッチ」をオンにする必要があります。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+「クラッチ」か「Next Gen Gameplay対応」をオンにする必要があります。
+
+[core 38]
+Needs Stall in high gears on.
+「高いギアでのエンスト」をオンにする必要があります。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「クラッチ」がオフの間は、常にペダルでエンジンがかかります。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 41]
+Not used with the Automatic shift pattern.
+シフトパターンが「オートマチック」のときは使われません。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+シフトパターンが「オートマチック」で「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 43]
+Needs Money shift damage on.
+「オーバーレブのダメージ」をオンにする必要があります。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「ブレーキ長押しでバック」がオンの間は使われません。
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+トラックを降りて、運転用のキーで歩き回れます。テンキーの9で降り、アンロック済みのトラックのキャブの横に立って押すと乗れます。長押しすると、降りたトラックに戻ります。Ctrlでダッシュ、Shiftでカーソルを表示します。コントローラーでは左スティックで歩き、右スティックで見回します。ボタンは下にあります。
+
+[walk_around 3]
+Get in: {1}
+乗る: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+トラックのキャブの横に立つと乗れます。キーを長押しすると、降りたトラックに戻ります。
+
+[walk_around 5]
+Get out and in
+乗り降り
+
+[walk_around 6]
+Get in when outside
+外にいるときに乗る
+
+[walk_around 7]
+Sprint
+ダッシュ
+
+[walk_around 8]
+Show the cursor
+カーソルを表示

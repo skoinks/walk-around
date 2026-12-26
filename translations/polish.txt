@@ -1,0 +1,210 @@
+Polish. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Można zmienić tylko w menu głównym, w sekcji MODY.
+
+[core 2]
+Press a key
+Naciśnij klawisz
+
+[core 3]
+or
+lub
+
+[core 4]
+D-pad up
+krzyżak w górę
+
+[core 5]
+D-pad down
+krzyżak w dół
+
+[core 6]
+D-pad left
+krzyżak w lewo
+
+[core 7]
+D-pad right
+krzyżak w prawo
+
+[core 8]
+left stick
+lewy drążek
+
+[core 9]
+right stick
+prawy drążek
+
+[core 10]
+Cross
+Krzyżyk
+
+[core 11]
+Circle
+Kółko
+
+[core 12]
+Square
+Kwadrat
+
+[core 13]
+Triangle
+Trójkąt
+
+[core 14]
+The same key is also {1}.
+Ten sam klawisz to także: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+W lewo i w prawo wybierasz klawiaturę lub kontroler. Potem naciśnij, aby zmienić.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klawiatura: naciśnij nowy klawisz. Esc zostawia stary. Delete przywraca pierwotny. Backspace usuwa przypisanie.
+
+[core 17]
+To change the controller button
+Aby zmienić przycisk kontrolera,
+
+[core 18]
+Press a button
+Naciśnij przycisk
+
+[core 19]
+Keyboard
+Klawiatura
+
+[core 20]
+Controller
+Kontroler
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Brak zainstalowanych modów. Umieść pliki .srmod w folderze scripts/srmods i uruchom grę ponownie.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+naciśnij nowy. Aby użyć dwóch naraz, przytrzymaj pierwszy i naciśnij drugi. Poczekaj, aby zostawić stary. W tym wierszu przytrzymaj w lewo, aby przywrócić pierwotny, lub w prawo, aby usunąć przypisanie.
+
+[core 23]
+The same controller button is also {1}.
+Ten sam przycisk kontrolera to także: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Działa tylko poza pojazdem, więc może to być przycisk, który podczas jazdy robi coś innego.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Pojedynczy przycisk przestaje podczas jazdy robić to, do czego używa go gra.
+
+[core 26]
+Can't use {1}
+Nie można użyć: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: wystąpił błąd, wyłączono do następnego wczytania gry
+
+[core 28]
+type
+wpisz
+
+[core 29]
+delete
+usuń
+
+[core 30]
+space
+spacja
+
+[core 31]
+capital
+wielka litera
+
+[core 32]
+done
+gotowe
+
+[core 33]
+cancel
+anuluj
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Robi to Next Gen Gameplay, gdy jego obsługa jest włączona.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nie działa przy włączonej opcji „Obsługa Next Gen Gameplay”.
+
+[core 36]
+Needs Clutch on.
+Wymaga opcji „Sprzęgło”.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Wymaga opcji „Sprzęgło” lub „Obsługa Next Gen Gameplay”.
+
+[core 38]
+Needs Stall in high gears on.
+Wymaga opcji „Gaśnięcie na wysokich biegach”.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Przy wyłączonej opcji „Sprzęgło” pedały zawsze uruchamiają silnik.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Przy włączonej opcji „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nie działa z układem biegów „Automatyczny”.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Z układem biegów „Automatyczny” i opcją „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 43]
+Needs Money shift damage on.
+Wymaga opcji „Uszkodzenia od złej redukcji”.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nie działa przy włączonej opcji „Cofanie hamulcem”.
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Wysiądź z pojazdu i chodź klawiszami jazdy. Numpad 9 pozwala wysiąść, a przy kabinie wsiąść do dowolnego odblokowanego pojazdu. Przytrzymaj, aby wrócić do poprzedniego pojazdu. Ctrl to sprint, a Shift pokazuje kursor. Na kontrolerze lewy drążek służy do chodzenia, a prawy do rozglądania się. Przyciski są poniżej.
+
+[walk_around 3]
+Get in: {1}
+Wsiądź: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Stań przy kabinie pojazdu, aby wsiąść. Przytrzymaj klawisz, aby wrócić do poprzedniego pojazdu.
+
+[walk_around 5]
+Get out and in
+Wysiądź i wsiądź
+
+[walk_around 6]
+Get in when outside
+Wsiądź, gdy jesteś na zewnątrz
+
+[walk_around 7]
+Sprint
+Sprint
+
+[walk_around 8]
+Show the cursor
+Pokaż kursor

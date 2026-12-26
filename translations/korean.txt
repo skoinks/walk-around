@@ -1,0 +1,210 @@
+Korean. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+메인 메뉴의 '모드'에서만 변경할 수 있습니다.
+
+[core 2]
+Press a key
+키를 누르세요
+
+[core 3]
+or
+또는
+
+[core 4]
+D-pad up
+방향 패드 위
+
+[core 5]
+D-pad down
+방향 패드 아래
+
+[core 6]
+D-pad left
+방향 패드 왼쪽
+
+[core 7]
+D-pad right
+방향 패드 오른쪽
+
+[core 8]
+left stick
+왼쪽 스틱
+
+[core 9]
+right stick
+오른쪽 스틱
+
+[core 10]
+Cross
+X 버튼
+
+[core 11]
+Circle
+동그라미 버튼
+
+[core 12]
+Square
+네모 버튼
+
+[core 13]
+Triangle
+세모 버튼
+
+[core 14]
+The same key is also {1}.
+같은 키가 '{1}'에도 사용됩니다.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+왼쪽과 오른쪽으로 키보드나 컨트롤러를 고른 뒤 눌러서 변경합니다.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+키보드: 새 키를 누르세요. Esc는 기존 키 유지, Delete는 기본값 복원, Backspace는 지정 해제입니다.
+
+[core 17]
+To change the controller button
+컨트롤러 버튼 변경:
+
+[core 18]
+Press a button
+버튼을 누르세요
+
+[core 19]
+Keyboard
+키보드
+
+[core 20]
+Controller
+컨트롤러
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+설치된 모드가 없습니다. .srmod 파일을 scripts/srmods 폴더에 넣고 게임을 재시작하세요.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+새 버튼을 누르세요. 두 개를 함께 쓰려면 첫 번째를 누른 채 두 번째를 누르세요. 기다리면 기존 버튼이 유지됩니다. 이 줄에서 왼쪽을 길게 누르면 기본값으로 돌아가고, 오른쪽을 길게 누르면 지정이 해제됩니다.
+
+[core 23]
+The same controller button is also {1}.
+같은 컨트롤러 버튼이 '{1}'에도 사용됩니다.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+트럭 밖에서만 작동하므로 운전 중에 다른 기능을 하는 버튼도 쓸 수 있습니다.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+버튼을 단독으로 지정하면 운전 중에는 그 버튼의 원래 기능이 작동하지 않습니다.
+
+[core 26]
+Can't use {1}
+사용할 수 없음: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+'{1}'에 오류가 발생해 다시 불러올 때까지 꺼집니다
+
+[core 28]
+type
+입력
+
+[core 29]
+delete
+지우기
+
+[core 30]
+space
+띄어쓰기
+
+[core 31]
+capital
+대문자
+
+[core 32]
+done
+완료
+
+[core 33]
+cancel
+취소
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 사용되지 않습니다.
+
+[core 36]
+Needs Clutch on.
+'클러치'를 켜야 합니다.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+'클러치' 또는 'Next Gen Gameplay 지원'을 켜야 합니다.
+
+[core 38]
+Needs Stall in high gears on.
+'고단 기어에서 시동 꺼짐'을 켜야 합니다.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+'클러치'가 꺼져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 41]
+Not used with the Automatic shift pattern.
+변속 패턴이 '자동'이면 사용되지 않습니다.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+변속 패턴이 '자동'이고 'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 43]
+Needs Money shift damage on.
+'과회전 변속 손상'을 켜야 합니다.
+
+[core 44]
+Not used with Hold brake to reverse on.
+'브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+트럭에서 내려 운전 키로 걸어 다닙니다. 숫자 패드 9로 내리고, 잠금 해제된 트럭의 운전석 옆에 서서 누르면 탑니다. 길게 누르면 내렸던 트럭으로 돌아갑니다. Ctrl은 달리기, Shift는 커서 표시입니다. 컨트롤러에서는 왼쪽 스틱으로 걷고 오른쪽 스틱으로 둘러봅니다. 버튼은 아래에 있습니다.
+
+[walk_around 3]
+Get in: {1}
+타기: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+타려면 트럭의 운전석 옆에 서세요. 키를 길게 누르면 내렸던 트럭으로 돌아갑니다.
+
+[walk_around 5]
+Get out and in
+내리기 및 타기
+
+[walk_around 6]
+Get in when outside
+밖에 있을 때 타기
+
+[walk_around 7]
+Sprint
+달리기
+
+[walk_around 8]
+Show the cursor
+커서 표시

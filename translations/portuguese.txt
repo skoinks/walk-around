@@ -1,0 +1,210 @@
+Brazilian Portuguese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Só pode ser alterado no menu principal, em MODS.
+
+[core 2]
+Press a key
+Aperte uma tecla
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+D-pad para cima
+
+[core 5]
+D-pad down
+D-pad para baixo
+
+[core 6]
+D-pad left
+D-pad esquerda
+
+[core 7]
+D-pad right
+D-pad direita
+
+[core 8]
+left stick
+analógico esquerdo
+
+[core 9]
+right stick
+analógico direito
+
+[core 10]
+Cross
+Cruz
+
+[core 11]
+Circle
+Círculo
+
+[core 12]
+Square
+Quadrado
+
+[core 13]
+Triangle
+Triângulo
+
+[core 14]
+The same key is also {1}.
+A mesma tecla também é usada em: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Esquerda e direita escolhem o teclado ou o controle. Depois aperte para alterar.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Teclado: aperte a nova tecla. Esc mantém a antiga. Delete volta à original. Backspace deixa sem nenhuma.
+
+[core 17]
+To change the controller button
+Para alterar o botão do controle,
+
+[core 18]
+Press a button
+Aperte um botão
+
+[core 19]
+Keyboard
+Teclado
+
+[core 20]
+Controller
+Controle
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nenhum mod instalado. Coloque arquivos .srmod na pasta scripts/srmods e reinicie o jogo.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+aperte o novo. Para usar dois juntos, segure o primeiro e aperte o segundo. Espere para manter o antigo. Nesta linha, segure para a esquerda para voltar ao original ou para a direita para deixar sem nenhum.
+
+[core 23]
+The same controller button is also {1}.
+O mesmo botão do controle também é usado em: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Só funciona fora do veículo, então pode ser um botão que faz outra coisa enquanto você dirige.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Um botão sozinho deixa de fazer o que faz no jogo enquanto você dirige.
+
+[core 26]
+Can't use {1}
+Não é possível usar {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1} teve um erro e fica desativado até você carregar de novo
+
+[core 28]
+type
+digitar
+
+[core 29]
+delete
+apagar
+
+[core 30]
+space
+espaço
+
+[core 31]
+capital
+maiúscula
+
+[core 32]
+done
+pronto
+
+[core 33]
+cancel
+cancelar
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+O Next Gen Gameplay cuida disso enquanto o suporte a ele está ativado.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Não é usado com “Suporte a Next Gen Gameplay” ativado.
+
+[core 36]
+Needs Clutch on.
+Requer “Embreagem” ativada.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Requer “Embreagem” ou “Suporte a Next Gen Gameplay” ativado.
+
+[core 38]
+Needs Stall in high gears on.
+Requer “Motor morre em marchas altas” ativado.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Os pedais sempre ligam o motor com “Embreagem” desativada.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Os pedais sempre ligam o motor com “Suporte a Next Gen Gameplay” ativado.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Não é usado com o esquema de marchas “Automático”.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Os pedais sempre ligam o motor com o esquema de marchas “Automático” e “Suporte a Next Gen Gameplay”.
+
+[core 43]
+Needs Money shift damage on.
+Requer “Dano por redução errada” ativado.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Não é usado com “Segurar freio para dar ré” ativado.
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Saia do veículo e ande com as teclas de dirigir. O 9 do teclado numérico faz você sair e entrar em qualquer veículo desbloqueado quando está ao lado da cabine. Segure para voltar ao veículo que você deixou. Ctrl corre e Shift mostra o cursor. No controle, o analógico esquerdo anda e o direito olha em volta. Os botões estão abaixo.
+
+[walk_around 3]
+Get in: {1}
+Entrar: {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Fique ao lado da cabine de um veículo para entrar. Segure a tecla para voltar ao que você deixou.
+
+[walk_around 5]
+Get out and in
+Sair e entrar
+
+[walk_around 6]
+Get in when outside
+Entrar quando estiver fora
+
+[walk_around 7]
+Sprint
+Correr
+
+[walk_around 8]
+Show the cursor
+Mostrar o cursor

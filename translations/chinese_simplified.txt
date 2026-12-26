@@ -1,0 +1,210 @@
+Simplified Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主菜单的“模组”中更改。
+
+[core 2]
+Press a key
+请按一个键
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向键上
+
+[core 5]
+D-pad down
+方向键下
+
+[core 6]
+D-pad left
+方向键左
+
+[core 7]
+D-pad right
+方向键右
+
+[core 8]
+left stick
+左摇杆
+
+[core 9]
+right stick
+右摇杆
+
+[core 10]
+Cross
+叉键
+
+[core 11]
+Circle
+圆圈键
+
+[core 12]
+Square
+方块键
+
+[core 13]
+Triangle
+三角键
+
+[core 14]
+The same key is also {1}.
+此按键也用于“{1}”。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右选择键盘或控制器，然后按下进行更改。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+键盘：按下新按键。Esc保留原按键，Delete恢复默认，Backspace清除按键。
+
+[core 17]
+To change the controller button
+更改控制器按键：
+
+[core 18]
+Press a button
+请按一个按键
+
+[core 19]
+Keyboard
+键盘
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+未安装模组。请将.srmod文件放入scripts/srmods文件夹，然后重启游戏。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按键。如需组合键，按住第一个再按第二个。不按则保留原按键。在此行按住左可恢复默认，按住右可清除按键。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按键也用于“{1}”。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+仅在卡车外有效，因此可以使用驾驶时另有用途的按键。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+单独使用一个按键时，驾驶中该按键原有的游戏功能会失效。
+
+[core 26]
+Can't use {1}
+无法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+“{1}”出错，重新读取存档前将保持关闭
+
+[core 28]
+type
+输入
+
+[core 29]
+delete
+删除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大写
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支持开启时，由Next Gen Gameplay负责此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+“Next Gen Gameplay支持”开启时不使用。
+
+[core 36]
+Needs Clutch on.
+需要开启“离合器”。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要开启“离合器”或“Next Gen Gameplay支持”。
+
+[core 38]
+Needs Stall in high gears on.
+需要开启“高挡位熄火”。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+“离合器”关闭时，踩踏板总会启动引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+“Next Gen Gameplay支持”开启时，踩踏板总会启动引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+换挡布局为“自动挡”时不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+换挡布局为“自动挡”且“Next Gen Gameplay支持”开启时，踩踏板总会启动引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要开启“错挡超转损坏”。
+
+[core 44]
+Not used with Hold brake to reverse on.
+“按住刹车倒车”开启时不使用。
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+下车并用驾驶按键四处走动。小键盘9用于下车，站在任意已解锁卡车的驾驶室旁按下即可上车，按住则回到你离开的卡车。Ctrl冲刺，Shift显示光标。使用控制器时，左摇杆行走，右摇杆环顾四周。按键见下方。
+
+[walk_around 3]
+Get in: {1}
+上车：{1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+站在卡车驾驶室旁即可上车。按住此键可回到你离开的卡车。
+
+[walk_around 5]
+Get out and in
+下车和上车
+
+[walk_around 6]
+Get in when outside
+在车外时上车
+
+[walk_around 7]
+Sprint
+冲刺
+
+[walk_around 8]
+Show the cursor
+显示光标

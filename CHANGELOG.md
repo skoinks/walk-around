@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3
+
+- New: the mod follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.
+- The newest loader (Sideloader 1.21).
+
 ## 1.2
 
 - Fixed: if you got out from the cab view, getting back in showed the truck from outside. It's now the view you left.

@@ -1,0 +1,210 @@
+French. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Modifiable uniquement dans le menu principal, sous MODS.
+
+[core 2]
+Press a key
+Pressez une touche
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+flèche haut
+
+[core 5]
+D-pad down
+flèche bas
+
+[core 6]
+D-pad left
+flèche gauche
+
+[core 7]
+D-pad right
+flèche droite
+
+[core 8]
+left stick
+stick gauche
+
+[core 9]
+right stick
+stick droit
+
+[core 10]
+Cross
+Croix
+
+[core 11]
+Circle
+Rond
+
+[core 12]
+Square
+Carré
+
+[core 13]
+Triangle
+Triangle
+
+[core 14]
+The same key is also {1}.
+La même touche sert aussi à : {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modifier.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
+
+[core 17]
+To change the controller button
+Pour changer le bouton de la manette,
+
+[core 18]
+Press a button
+Pressez un bouton
+
+[core 19]
+Keyboard
+Clavier
+
+[core 20]
+Controller
+Manette
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Aucun mod installé. Placez des fichiers .srmod dans le dossier scripts/srmods et redémarrez le jeu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+appuyez sur le nouveau. Pour en combiner deux, maintenez le premier et appuyez sur le second. Attendez pour garder l'ancien. Sur cette ligne, maintenez gauche pour celui d'origine ou droite pour aucun.
+
+[core 23]
+The same controller button is also {1}.
+Le même bouton de manette sert aussi à : {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Il ne sert qu'hors du camion : ce peut donc être un bouton qui fait autre chose quand vous conduisez.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Un bouton seul perd sa fonction du jeu pendant que vous conduisez.
+
+[core 26]
+Can't use {1}
+{1} inutilisable
+
+[core 27]
+{1} had an error and is off until you load again
+{1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 28]
+type
+écrire
+
+[core 29]
+delete
+effacer
+
+[core 30]
+space
+espace
+
+[core 31]
+capital
+majuscule
+
+[core 32]
+done
+terminé
+
+[core 33]
+cancel
+annuler
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Sans effet quand « Compatibilité Next Gen Gameplay » est activé.
+
+[core 36]
+Needs Clutch on.
+« Embrayage » doit être activé.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+« Embrayage » ou « Compatibilité Next Gen Gameplay » doit être activé.
+
+[core 38]
+Needs Stall in high gears on.
+« Calage sur rapports longs » doit être activé.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Quand « Embrayage » est désactivé, les pédales démarrent toujours le moteur.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Quand « Compatibilité Next Gen Gameplay » est activé, les pédales démarrent toujours le moteur.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Sans effet avec la grille de vitesses « Automatique ».
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Avec la grille de vitesses « Automatique » et « Compatibilité Next Gen Gameplay », les pédales démarrent toujours le moteur.
+
+[core 43]
+Needs Money shift damage on.
+« Dégâts de surrégime » doit être activé.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Sans effet quand « Maintenir frein pour reculer » est activé.
+
+[walk_around 1]
+Walk Around
+Walk Around
+
+[walk_around 2]
+Get out of the truck and walk around with the driving keys. Numpad 9 gets you out and into any unlocked truck when you stand by its cab. Hold it to go back to the truck you left. Ctrl sprints and Shift shows the cursor. On a controller the left stick walks and the right stick looks around. The buttons are below.
+Descendez du camion et marchez avec les touches de conduite. Numpad 9 vous fait descendre, et monter dans tout camion débloqué quand vous êtes près de sa cabine. Maintenez la touche pour revenir au camion que vous avez quitté. Ctrl fait courir et Shift affiche le curseur. À la manette, le stick gauche fait marcher et le stick droit regarde autour. Les boutons sont ci-dessous.
+
+[walk_around 3]
+Get in: {1}
+Monter : {1}
+
+[walk_around 4]
+Stand by a truck's cab to get in. Hold the key to go back to the one you left.
+Placez-vous près de la cabine d'un camion pour monter. Maintenez la touche pour revenir à celui que vous avez quitté.
+
+[walk_around 5]
+Get out and in
+Descendre et monter
+
+[walk_around 6]
+Get in when outside
+Monter depuis l'extérieur
+
+[walk_around 7]
+Sprint
+Courir
+
+[walk_around 8]
+Show the cursor
+Afficher le curseur
