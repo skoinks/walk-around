@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4
+
+- The newest loader (Sideloader 1.22).
+
 ## 1.3
 
 - New: the mod follows the game's language, with 11 translations next to English. They're made by AI, and corrections are welcome.
