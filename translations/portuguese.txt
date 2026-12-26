@@ -177,6 +177,10 @@ Requer “Dano por redução errada” ativado.
 Not used with Hold brake to reverse on.
 Não é usado com “Segurar freio para dar ré” ativado.
 
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+O Exterior Gauges faz isso. A opção “Correção do painel” dele está ligada.
+
 [walk_around 1]
 Walk Around
 Walk Around

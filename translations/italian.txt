@@ -177,6 +177,10 @@ Richiede «Danni da fuorigiri» attivo.
 Not used with Hold brake to reverse on.
 Non usato con «Tieni il freno per la retro» attivo.
 
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Lo fa Exterior Gauges. La sua opzione “Correzione strumenti cabina” è attiva.
+
 [walk_around 1]
 Walk Around
 Walk Around

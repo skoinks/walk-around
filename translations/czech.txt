@@ -177,6 +177,10 @@ Vyžaduje volbu „Poškození špatným podřazením“.
 Not used with Hold brake to reverse on.
 Nepoužívá se při zapnuté volbě „Couvání brzdou“.
 
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Dělá to Exterior Gauges. Jeho volba „Oprava budíků v kabině“ je zapnutá.
+
 [walk_around 1]
 Walk Around
 Walk Around

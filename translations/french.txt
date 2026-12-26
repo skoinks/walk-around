@@ -177,6 +177,10 @@ Needs Money shift damage on.
 Not used with Hold brake to reverse on.
 Sans effet quand « Maintenir frein pour reculer » est activé.
 
+[core 46]
+Exterior Gauges does this. Its own Cab gauge fix is on.
+Exterior Gauges s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
+
 [walk_around 1]
 Walk Around
 Walk Around
