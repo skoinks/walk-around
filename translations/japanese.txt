@@ -65,6 +65,10 @@ Left and right choose the keyboard or the controller. Then press to change it.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+ハンドル: キーボード側を選び、ハンドルのボタンを押します。キーもそのまま使えます。
+
 [core 17]
 To change the controller button
 コントローラーのボタンの変更:
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 49]
+Wheel button {1}
+ハンドルボタン{1}
 
 [core 28]
 type

@@ -65,6 +65,10 @@ W lewo i w prawo wybierasz klawiaturę lub kontroler. Potem naciśnij, aby zmien
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Klawiatura: naciśnij nowy klawisz. Esc zostawia stary. Delete przywraca pierwotny. Backspace usuwa przypisanie.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Kierownica: wybierz stronę klawiatury i naciśnij przycisk na kierownicy. Klawisz nadal działa.
+
 [core 17]
 To change the controller button
 Aby zmienić przycisk kontrolera,
@@ -108,6 +112,10 @@ Nie można użyć: {1}
 [core 27]
 {1} had an error and is off until you load again
 {1}: wystąpił błąd, wyłączono do następnego wczytania gry
+
+[core 49]
+Wheel button {1}
+Przycisk kierownicy {1}
 
 [core 28]
 type

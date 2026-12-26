@@ -65,6 +65,10 @@ Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modi
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant : choisissez le côté clavier et appuyez sur un bouton du volant. La touche du clavier marche toujours.
+
 [core 17]
 To change the controller button
 Pour changer le bouton de la manette,
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 {1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 49]
+Wheel button {1}
+Bouton {1} du volant
 
 [core 28]
 type

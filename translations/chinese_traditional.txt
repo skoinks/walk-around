@@ -65,6 +65,10 @@ Left and right choose the keyboard or the controller. Then press to change it.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 鍵盤：按下新按鍵。Esc保留原按鍵，Delete恢復預設，Backspace清除按鍵。
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+方向盤：選擇鍵盤一側，然後按下方向盤上的按鈕。原按鍵仍然有效。
+
 [core 17]
 To change the controller button
 變更控制器按鈕：
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 「{1}」發生錯誤，重新載入前將保持關閉
+
+[core 49]
+Wheel button {1}
+方向盤按鈕{1}
 
 [core 28]
 type

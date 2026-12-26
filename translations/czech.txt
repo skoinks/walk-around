@@ -65,6 +65,10 @@ Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant: vyber stranu klávesnice a stiskni tlačítko na volantu. Klávesa funguje dál.
+
 [core 17]
 To change the controller button
 Chceš-li změnit tlačítko ovladače,
@@ -108,6 +112,10 @@ Nelze použít: {1}
 [core 27]
 {1} had an error and is off until you load again
 {1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 49]
+Wheel button {1}
+Tlačítko volantu {1}
 
 [core 28]
 type

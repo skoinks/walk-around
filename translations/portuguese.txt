@@ -65,6 +65,10 @@ Esquerda e direita escolhem o teclado ou o controle. Depois aperte para alterar.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Teclado: aperte a nova tecla. Esc mantém a antiga. Delete volta à original. Backspace deixa sem nenhuma.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volante: escolha o lado do teclado e aperte um botão do volante. A tecla continua funcionando.
+
 [core 17]
 To change the controller button
 Para alterar o botão do controle,
@@ -108,6 +112,10 @@ Não é possível usar {1}
 [core 27]
 {1} had an error and is off until you load again
 {1} teve um erro e fica desativado até você carregar de novo
+
+[core 49]
+Wheel button {1}
+Botão {1} do volante
 
 [core 28]
 type

@@ -65,6 +65,10 @@ Sinistra e destra scelgono la tastiera o il controller. Poi premi per cambiare.
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Tastiera: premi il nuovo tasto. Esc mantiene il vecchio. Delete ripristina l'originale. Backspace lo lascia vuoto.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volante: scegli il lato tastiera e premi un pulsante del volante. Il tasto della tastiera continua a funzionare.
+
 [core 17]
 To change the controller button
 Per cambiare il pulsante del controller,
@@ -108,6 +112,10 @@ Non puoi usare {1}
 [core 27]
 {1} had an error and is off until you load again
 {1} ha avuto un errore e resta disattivato fino al prossimo caricamento
+
+[core 49]
+Wheel button {1}
+Pulsante volante {1}
 
 [core 28]
 type

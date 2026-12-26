@@ -65,6 +65,10 @@ Mit links und rechts wählst du Tastatur oder Controller. Dann drücken, um die 
 Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
 Tastatur: neue Taste drücken. Esc behält die alte. Delete stellt die ursprüngliche wieder her. Backspace lässt sie leer.
 
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Lenkrad: wähle die Tastaturseite und drücke eine Taste am Lenkrad. Die Taste der Tastatur geht weiterhin.
+
 [core 17]
 To change the controller button
 Zum Ändern der Controllertaste
@@ -108,6 +112,10 @@ Can't use {1}
 [core 27]
 {1} had an error and is off until you load again
 {1}: Fehler, bis zum nächsten Laden aus
+
+[core 49]
+Wheel button {1}
+Lenkradtaste {1}
 
 [core 28]
 type
