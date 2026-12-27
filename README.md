@@ -84,6 +84,7 @@ Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
+- [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
