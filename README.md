@@ -35,7 +35,7 @@ On a PlayStation controller, D-pad left is the game's engine button, so getting 
 
 ## Requirements
 
-- SnowRunner on PC. Tested on the Steam version.
+- SnowRunner on PC, Steam or Epic.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader, the mod loader, is included.
