@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
 
+[core 56]
+Only used while your truck is shown as an arrow.
+仅在您的卡车显示为箭头时使用。
+
 [walk_around 1]
 Walk Around
 Walk Around

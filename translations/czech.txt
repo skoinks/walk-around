@@ -209,6 +209,10 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
+
 [walk_around 1]
 Walk Around
 Walk Around

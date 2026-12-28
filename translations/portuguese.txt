@@ -209,6 +209,10 @@ Requer “Chuva e neve mais finas” ativada.
 Only used with Weather on As the map has it.
 Só é usado com “Clima” em “Como no mapa”.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Só é usado quando seu caminhão aparece como uma seta.
+
 [walk_around 1]
 Walk Around
 Walk Around

@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
 
+[core 56]
+Only used while your truck is shown as an arrow.
+내 트럭이 화살표로 표시될 때만 사용됩니다.
+
 [walk_around 1]
 Walk Around
 Walk Around

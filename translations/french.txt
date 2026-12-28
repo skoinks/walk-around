@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 Ne sert que si « Météo » est sur « Celle de la carte ».
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Ne sert que si votre camion est affiché comme une flèche.
+
 [walk_around 1]
 Walk Around
 Walk Around

@@ -209,6 +209,10 @@ Richiede «Pioggia e neve più fini» attivo.
 Only used with Weather on As the map has it.
 Usato solo con «Meteo» su «Quello della mappa».
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Usato solo quando il tuo camion è mostrato come una freccia.
+
 [walk_around 1]
 Walk Around
 Walk Around

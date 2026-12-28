@@ -209,6 +209,10 @@ Requiere «Lluvia y nieve más finas» activado.
 Only used with Weather on As the map has it.
 Solo se usa con «Tiempo» en «El del mapa».
 
+[core 56]
+Only used while your truck is shown as an arrow.
+Solo se usa cuando tu camión se muestra como una flecha.
+
 [walk_around 1]
 Walk Around
 Walk Around

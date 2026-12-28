@@ -209,6 +209,10 @@ Needs Finer rain and snow on.
 Only used with Weather on As the map has it.
 「天気」が「マップのまま」のときだけ使われます。
 
+[core 56]
+Only used while your truck is shown as an arrow.
+自分のトラックが矢印で表示されているときだけ使われます。
+
 [walk_around 1]
 Walk Around
 Walk Around
