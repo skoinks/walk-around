@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8
+
+- Small fixes in the translations.
+- The newest loader (Sideloader 1.28).
+
 ## 1.7
 
 - Installs through Spotter Launcher too. Add Sideloader there as well.
