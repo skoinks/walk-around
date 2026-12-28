@@ -47,6 +47,8 @@ Sideloader, the mod loader, is included.
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
 4. Start the game. **MODS** in the main menu has the switch and the keys.
 
+It also installs through Spotter Launcher: add [Sideloader](https://github.com/skoinks/sideloader) there too. The `.modinfo.json` and `.banner.png` files in the zip are for it.
+
 On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
 
 ```
@@ -58,7 +60,7 @@ To update, copy the new `scripts` folder over the old one.
 `srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
 [Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
 
-To uninstall, delete `scripts\srmods\walk_around.srmod`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
+To uninstall, delete `scripts\srmods\walk_around.srmod` and `scripts\walk_around.asi`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
 
 ## Known limits
 

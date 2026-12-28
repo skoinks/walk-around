@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7
+
+- Installs through Spotter Launcher too. Add Sideloader there as well.
+- The newest loader (Sideloader 1.27).
+
 ## 1.6
 
 - Fixed: with some ASI loaders the mod didn't start, or only on some starts of the game.
