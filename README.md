@@ -2,6 +2,8 @@
 
 ![Walk Around](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 **Walk Around is now part of [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), from version 1.28 on. There are no more
 updates here.** Your settings are kept when you install it over this one. The other mods in the pack can each be switched off in MODS.
 
